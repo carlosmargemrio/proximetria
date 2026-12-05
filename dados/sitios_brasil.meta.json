@@ -4,27 +4,27 @@
   "fonte": "SICG/IPHAN — camada SICG:sitios",
   "endpoint": "https://geoserver.iphan.gov.br/geoserver/ows",
   "wfs_version": "1.0.0",
-  "ultima_consulta_utc": "2026-12-03T07:49:54Z",
-  "ultima_atualizacao_utc": "2026-12-03T07:49:54Z",
-  "total_registros": 32961,
+  "ultima_consulta_utc": "2026-12-05T08:02:24Z",
+  "ultima_atualizacao_utc": "2026-12-05T08:02:24Z",
+  "total_registros": 32973,
   "sem_coordenadas": 0,
-  "sem_municipio": 32961,
+  "sem_municipio": 32973,
   "com_fotografia": 0,
-  "novos_desde_ultima": 7,
-  "alterados_desde_ultima": 0,
+  "novos_desde_ultima": 12,
+  "alterados_desde_ultima": 6,
   "primeira_carga": false,
   "arquivos": {
     "sitios_brasil.json": {
-      "bytes": 7613065,
-      "sha256": "53a05b9b7a77d8afe5f5971bb10dd64555ed75752ae08d381ae9fdf39fd27165"
+      "bytes": 7615720,
+      "sha256": "5389a952971cfafe18080ab772a5fcf0cf7be13fce575fa26220cd75e01bece6"
     },
     "sitios_brasil_detalhes.json": {
-      "bytes": 12750766,
-      "sha256": "000f11d6e37785119952c7314e9d7cfe7a00eca1331447aa773a95dedee754d3"
+      "bytes": 12755256,
+      "sha256": "bde8080fd43b0cf137745b523cbc4987c553b1cc509cc597f750431d6f6db12e"
     },
     "novos_sitios.json": {
-      "bytes": 1588,
-      "sha256": "cf892f2a336868f407a48958e0102876cde226b161360fb947b3e7e8375b2aff"
+      "bytes": 2714,
+      "sha256": "176676bdd3d1f2d3852f323af12488886c522724f7a73dd1aa079b484876547a"
     }
   }
 }
