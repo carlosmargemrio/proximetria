@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'proximetria-v1.0.7';
+const CACHE_VERSION = 'proximetria-v1.0.10';
 const CORE_CACHE = `${CACHE_VERSION}-core`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 const TILE_CACHE = `${CACHE_VERSION}-tiles`;
@@ -15,6 +15,8 @@ const CORE = [
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './dados/sitios_brasil.json',
+  './assets/js/municipios.js',
+  './dados/municipios_ibge.json',
   './dados/sitios_brasil.meta.json'
 ];
 
