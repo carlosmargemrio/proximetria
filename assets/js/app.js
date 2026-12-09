@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.0.9';
+  const VERSION = '1.0.10';
 
   const state = {
     config: null,
@@ -346,10 +346,18 @@
     }
 
     state.meta = meta || {};
-    state.sites = sites;
+state.sites = sites;
 
-    populateUfFilter();
-    renderDatasetStatus();
+populateUfFilter();
+
+await window.PMMunicipios?.init(
+  state.sites,
+  el.coordInput,
+  el.ufFilter,
+  el.calculateButton
+);
+
+renderDatasetStatus();
 
     if (!sites.length) {
       el.emptyState.innerHTML =
@@ -570,6 +578,15 @@
   }
 
   function matchesSite(site, query) {
+
+    const municipal = window.PMMunicipios?.match(
+  site,
+  query
+);
+
+if (typeof municipal === 'boolean') {
+  return municipal;
+}
     const q = norm(query);
     const name = norm(site.identificacao_bem);
 
