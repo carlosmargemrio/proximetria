@@ -4,8 +4,8 @@
   "fonte": "SICG/IPHAN — camada SICG:sitios",
   "endpoint": "https://geoserver.iphan.gov.br/geoserver/ows",
   "wfs_version": "1.0.0",
-  "ultima_consulta_utc": "2026-12-07T08:35:07Z",
-  "ultima_atualizacao_utc": "2026-12-07T08:35:07Z",
+  "ultima_consulta_utc": "2026-12-09T11:41:57Z",
+  "ultima_atualizacao_utc": "2026-12-09T11:41:57Z",
   "total_registros": 32973,
   "sem_coordenadas": 0,
   "sem_municipio": 32973,
@@ -20,7 +20,7 @@
     },
     "sitios_brasil_detalhes.json": {
       "bytes": 12755256,
-      "sha256": "1cc071e0fa1b2aa498bff4400093611963a1dfe2d81f3fdc547fe1237e3c60d7"
+      "sha256": "e1fff6d2f1cfe7f9af648c026ef95d6601669baa35dbf0abfe6396813934fb58"
     },
     "novos_sitios.json": {
       "bytes": 3,
